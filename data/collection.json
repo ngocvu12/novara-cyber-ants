@@ -1,0 +1,16 @@
+{
+  "name": "NOVARA Cyber Ants",
+  "description": "NOVARA Cyber Ants is a collection of 10 unique digital collectibles.",
+  "image": "ipfs://bafybeigaar4k6vp3ywps5sknemspdaqwzhlo3cmcu3auostksfjv6maime",
+  "external_url": "http://localhost:3000",
+  "seller_fee_basis_points": 500,
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "ipfs://bafybeigaar4k6vp3ywps5sknemspdaqwzhlo3cmcu3auostksfjv6maime",
+        "type": "image/webp"
+      }
+    ]
+  }
+}
